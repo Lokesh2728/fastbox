@@ -1,0 +1,17 @@
+{
+    "A2": {
+        "packages_delivered": 2,
+        "total_distance": 38.1,
+        "efficiency": 19.05
+    },
+    "A4": {
+        "packages_delivered": 6,
+        "total_distance": 77.55,
+        "efficiency": 12.93
+    },
+    "A3": {
+        "packages_delivered": 3,
+        "total_distance": 151.89,
+        "efficiency": 50.63
+    }
+}
